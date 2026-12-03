@@ -32,9 +32,15 @@ export default function InstallButton() {
     <>
       <button onClick={click} className="btn btn-ghost !min-h-[40px] !px-3"><Download size={16} /><span className="hidden sm:inline">Install app</span></button>
       {help && (
+<<<<<<< HEAD
         <div role="dialog" aria-modal="true" aria-label="Install MARO" className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 p-4 sm:items-center" onClick={() => setHelp(false)}>
           <div className="w-full max-w-sm rounded-2xl border border-ink-600 bg-ink-800 p-5" onClick={(e) => e.stopPropagation()}>
             <div className="mb-3 flex items-center justify-between"><h2 className="font-semibold">Install MARO on iPhone or iPad</h2>
+=======
+        <div role="dialog" aria-modal="true" aria-label="Install MARO AI" className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 p-4 sm:items-center" onClick={() => setHelp(false)}>
+          <div className="w-full max-w-sm rounded-2xl border border-ink-600 bg-ink-800 p-5" onClick={(e) => e.stopPropagation()}>
+            <div className="mb-3 flex items-center justify-between"><h2 className="font-semibold">Install MARO AI on iPhone or iPad</h2>
+>>>>>>> origin/main
               <button aria-label="Close" onClick={() => setHelp(false)} className="p-2"><X size={18} /></button></div>
             <ol className="list-decimal space-y-2 pl-5 text-sm text-mute">
               <li>Open this page in <b className="text-paper">Safari</b>.</li>

@@ -1,7 +1,13 @@
 {
+<<<<<<< HEAD
   "name": "MARO",
   "short_name": "MARO",
   "description": "Social, videos, Shorts, music, messaging and an AI assistant in one app.",
+=======
+  "name": "MARO AI",
+  "short_name": "MARO AI",
+  "description": "An all-in-one AI assistant for everyday questions, coding, health information and learning.",
+>>>>>>> origin/main
   "id": "/",
   "start_url": "/?source=pwa",
   "scope": "/",
@@ -9,7 +15,11 @@
   "orientation": "portrait",
   "theme_color": "#0B0E13",
   "background_color": "#0B0E13",
+<<<<<<< HEAD
   "categories": ["social", "entertainment", "productivity"],
+=======
+  "categories": ["productivity", "education"],
+>>>>>>> origin/main
   "icons": [
     { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },

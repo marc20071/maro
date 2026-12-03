@@ -5,7 +5,11 @@ import './globals.css';
 import ServiceWorker from '@/components/ServiceWorker';
 
 const SITE_URL = 'https://maroai.vercel.app';
+<<<<<<< HEAD
 const SITE_NAME = 'MARO';
+=======
+const SITE_NAME = 'MARO AI';
+>>>>>>> origin/main
 const MONETAG_ID = 'c8e74ae6ead447a698702cc796eec418';
 const GOOGLE_VERIFICATION =
   'qYPvRFyHCkzwqItYAul-sPsUPP3Ino476Er0fhX7hks';
@@ -26,12 +30,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
 
   title: {
+<<<<<<< HEAD
     default: 'MARO - Social, Video, Music, Messaging & AI',
     template: '%s | MARO',
   },
 
   description:
     'MARO brings social posts, videos, Shorts, music, messaging, stories and an intelligent AI assistant together in one app.',
+=======
+    default: 'MARO AI - Your Intelligent AI Assistant',
+    template: '%s | MARO AI',
+  },
+
+  description:
+    'Meet MARO AI, your intelligent AI assistant for everyday questions, coding, learning, productivity and reliable health information.',
+>>>>>>> origin/main
 
   applicationName: SITE_NAME,
   generator: 'Next.js',
@@ -42,7 +55,11 @@ export const metadata: Metadata = {
   },
 
   keywords: [
+<<<<<<< HEAD
     'MARO',
+=======
+    'MARO AI',
+>>>>>>> origin/main
     'MaroAI',
     'AI assistant',
     'artificial intelligence',
@@ -105,24 +122,40 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: SITE_URL,
     siteName: SITE_NAME,
+<<<<<<< HEAD
     title: 'MARO - Social, Video, Music, Messaging & AI',
     description:
       'Social, video, Shorts, music, messaging and an AI assistant in one place.',
+=======
+    title: 'MARO AI - Your Intelligent AI Assistant',
+    description:
+      'One intelligent AI assistant for everyday questions, coding, learning and productivity.',
+>>>>>>> origin/main
     images: [
       {
         url: '/icons/icon-512.png',
         width: 512,
         height: 512,
+<<<<<<< HEAD
         alt: 'MARO Logo',
+=======
+        alt: 'MARO AI Logo',
+>>>>>>> origin/main
       },
     ],
   },
 
   twitter: {
     card: 'summary_large_image',
+<<<<<<< HEAD
     title: 'MARO - Social, Video, Music, Messaging & AI',
     description:
       'Discover MARO: social, video, Shorts, music, messaging and AI.',
+=======
+    title: 'MARO AI - Your Intelligent AI Assistant',
+    description:
+      'Discover MARO AI, your intelligent assistant for coding, learning and everyday questions.',
+>>>>>>> origin/main
     images: ['/icons/icon-512.png'],
   },
 
@@ -305,7 +338,11 @@ export default function RootLayout({
       </head>
 
       <body>
+<<<<<<< HEAD
         {/* MARO installation banner */}
+=======
+        {/* MARO AI installation banner */}
+>>>>>>> origin/main
         <div id="maro-install-banner">
           <div id="maro-install-banner-content">
             <div id="maro-install-icon">
@@ -328,7 +365,11 @@ export default function RootLayout({
 
             <div id="maro-install-message">
               <div id="maro-install-title">
+<<<<<<< HEAD
                 Install MARO
+=======
+                Install MARO AI
+>>>>>>> origin/main
               </div>
 
               <div id="maro-install-description">
@@ -439,14 +480,22 @@ export default function RootLayout({
 
                   if (isIOS) {
                     alert(
+<<<<<<< HEAD
                       'Install MARO:\\n\\n' +
+=======
+                      'Install MARO AI:\\n\\n' +
+>>>>>>> origin/main
                       '1. Tap the Share button in Safari.\\n' +
                       '2. Select "Add to Home Screen".\\n' +
                       '3. Tap Add.'
                     );
                   } else {
                     alert(
+<<<<<<< HEAD
                       'To install MARO:\\n\\n' +
+=======
+                      'To install MARO AI:\\n\\n' +
+>>>>>>> origin/main
                       'Open your browser menu and select "Install app" or "Add to Home Screen".'
                     );
                   }

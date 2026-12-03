@@ -8,12 +8,20 @@ export default function Loading() {
 
           <img
             src="/icons/maro.svg"
+<<<<<<< HEAD
             alt="MARO"
+=======
+            alt="Maro AI"
+>>>>>>> origin/main
             className="maro-loading-logo"
           />
         </div>
 
+<<<<<<< HEAD
         <h2>MARO</h2>
+=======
+        <h2>MARO AI</h2>
+>>>>>>> origin/main
 
         <p>maro ai</p>
 

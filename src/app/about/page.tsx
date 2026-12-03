@@ -2,10 +2,17 @@
 export default function AboutPage() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-16 text-white">
+<<<<<<< HEAD
       <h1 className="mb-6 text-4xl font-bold">About MARO</h1>
 
       <p className="mb-6 leading-8 text-gray-400">
         MARO is an AI-powered platform designed to make
+=======
+      <h1 className="mb-6 text-4xl font-bold">About Maro AI</h1>
+
+      <p className="mb-6 leading-8 text-gray-400">
+        Maro AI is an AI-powered platform designed to make
+>>>>>>> origin/main
         artificial intelligence accessible, useful, and easy
         to use. Our goal is to help people learn, create,
         solve problems, explore ideas, and improve their
@@ -39,7 +46,11 @@ export default function AboutPage() {
       </h2>
 
       <p className="leading-8 text-gray-400">
+<<<<<<< HEAD
         MARO is independently developed and maintained
+=======
+        Maro AI is independently developed and maintained
+>>>>>>> origin/main
         by GISUBIZO Marc.
       </p>
 
