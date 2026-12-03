@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/m/cron", "schedule": "*/15 * * * *" }
+  ]
+}

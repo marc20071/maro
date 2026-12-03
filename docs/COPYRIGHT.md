@@ -1,0 +1,4 @@
+# Copyright workflow
+Uploads require an ownership declaration (stored). After upload `runCopyrightScan` records a scan row. **If no provider is configured the status is `not_configured` – the platform does not claim content was checked.**
+Providers implement `CopyrightProvider` in `src/lib/m/providers/copyright.ts`. An ACRCloud adapter skeleton is included: it checks connectivity but **its file-submission mapping is intentionally unfinished** (it returns `failed` rather than inventing a result). To go live, complete `scan()` for your ACRCloud container/bucket (or add Audible Magic etc.).
+Manual tools (working without a provider): claim form (Studio → Copyright), admin review (uphold → restrict + strike, reject), disputes, appeals, strikes (3 active = account suspended + monetization suspended), takedown/restore.

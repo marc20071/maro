@@ -1,0 +1,6 @@
+# Payments, monetization, ad billing
+- **Ad billing** is an internal ledger: advertisers hold a `balance_cents`; every valid view/click/impression is charged atomically by the SQL function `ad_record_event` (budget, daily cap, frequency cap, dedupe, velocity checks, own-ad exclusion). The client never sends cost or validity.
+- **Deposits** use Flutterwave (cards + MTN/Airtel Mobile Money Rwanda) when `FLUTTERWAVE_SECRET_KEY` is set: server creates a hosted payment link; the balance is credited only after server-to-server verification (return page or webhook `POST /api/m/payments/webhook` with `FLUTTERWAVE_WEBHOOK_HASH`). Without keys deposits are recorded as `unconfigured`, balance unchanged. Stripe is a stub (not implemented).
+- **Creator payouts**: creators request; finance admins process and record the provider reference. **Nothing is automatically paid out and no payout API is called.** Earnings are entered by finance admins (`/admin/platform` → Creator revenue) from real revenue; the app does not fabricate earnings.
+- Monetization rules (1,000 followers AND 10M eligible likes OR 10M eligible Shorts views, lifetime by default) are admin-configurable. Eligibility is computed in SQL from valid data only (no self-likes, no flagged views, not restricted/removed content).
+**Not verified:** Flutterwave calls were not exercised with real credentials.
