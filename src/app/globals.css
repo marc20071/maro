@@ -185,7 +185,6 @@ body { font-family: var(--font-sans), system-ui, sans-serif; -webkit-font-smooth
     transition-duration: 0.01ms !important;
   }
 }
-<<<<<<< HEAD
 
 /* ---------- MARO platform additions (appended; existing styles untouched) ---------- */
 .no-scrollbar { scrollbar-width: none; }
@@ -197,5 +196,3 @@ body { font-family: var(--font-sans), system-ui, sans-serif; -webkit-font-smooth
 .shorts-item { scroll-snap-align: start; scroll-snap-stop: always; }
 .pb-nav { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
 @media (min-width: 768px) { .pb-nav { padding-bottom: 0; } }
-=======
->>>>>>> origin/main

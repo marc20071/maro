@@ -16,11 +16,7 @@ export default function TermsPage() {
           </h2>
 
           <p>
-<<<<<<< HEAD
             By accessing or using MARO, you agree
-=======
-            By accessing or using Maro AI, you agree
->>>>>>> origin/main
             to these Terms of Service. If you do not
             agree, you should discontinue using
             the platform.
@@ -33,11 +29,7 @@ export default function TermsPage() {
           </h2>
 
           <p>
-<<<<<<< HEAD
             MARO provides artificial intelligence
-=======
-            Maro AI provides artificial intelligence
->>>>>>> origin/main
             tools intended to assist with questions,
             writing, learning, coding, creativity,
             and productivity. Features may change,
@@ -92,11 +84,7 @@ export default function TermsPage() {
           </p>
 
           <p>
-<<<<<<< HEAD
             MARO should not replace professional
-=======
-            Maro AI should not replace professional
->>>>>>> origin/main
             legal, medical, financial, or other
             qualified advice when such advice is
             necessary.
@@ -109,11 +97,7 @@ export default function TermsPage() {
           </h2>
 
           <p>
-<<<<<<< HEAD
             The MARO platform, branding,
-=======
-            The Maro AI platform, branding,
->>>>>>> origin/main
             design, and original software are
             protected by applicable intellectual
             property laws.
@@ -132,19 +116,11 @@ export default function TermsPage() {
           </h2>
 
           <p>
-<<<<<<< HEAD
             MARO may display advertisements
             from third-party advertising providers.
             Advertisements and advertiser websites
             are not necessarily operated or
             endorsed by MARO.
-=======
-            Maro AI may display advertisements
-            from third-party advertising providers.
-            Advertisements and advertiser websites
-            are not necessarily operated or
-            endorsed by Maro AI.
->>>>>>> origin/main
           </p>
 
           <p>
@@ -194,11 +170,7 @@ export default function TermsPage() {
 
           <p>
             To the extent permitted by applicable
-<<<<<<< HEAD
             law, MARO is provided on an
-=======
-            law, Maro AI is provided on an
->>>>>>> origin/main
             "as available" basis. We are not
             responsible for losses arising from
             reliance on AI-generated content,
@@ -229,11 +201,7 @@ export default function TermsPage() {
           <p>
             GISUBIZO Marc
             <br />
-<<<<<<< HEAD
             MARO Developer
-=======
-            Maro AI Developer
->>>>>>> origin/main
             <br />
             <a
               href="mailto:marcgisubi@gmail.com"

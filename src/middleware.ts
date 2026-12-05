@@ -17,7 +17,6 @@ const PUBLIC_ROUTES = [
   '/manifest.webmanifest',
   '/sw.js',
   '/api/chat',
-<<<<<<< HEAD
   // MARO platform: guests may browse. Mutating API routes enforce sign-in themselves (requireUser).
   '/videos',
   '/watch',
@@ -27,8 +26,6 @@ const PUBLIC_ROUTES = [
   '/u',
   '/post',
   '/api/m',
-=======
->>>>>>> origin/main
 ];
 
 const PUBLIC_FILES = [

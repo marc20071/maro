@@ -28,8 +28,8 @@ export function VoicePlayer({ bucket, path, bars, duration, src }: { bucket?: st
 /** Recording UI: record -> stop -> preview -> send/cancel. Handles permission and device errors. */
 export function VoiceRecorder({ onSend, onCancel }: { onSend: (blob: Blob, seconds: number, bars: number[]) => Promise<void>; onCancel: () => void }) {
   const toast = useToast(); const [state, setState] = useState<'idle' | 'recording' | 'preview'>('idle'); const [secs, setSecs] = useState(0); const [blob, setBlob] = useState<Blob | null>(null); const [url, setUrl] = useState<string | null>(null); const [bars, setBars] = useState<number[]>([]); const [live, setLive] = useState<number[]>([]); const [sending, setSending] = useState(false);
-  const rec = useRef<MediaRecorder | null>(null); const stream = useRef<MediaStream | null>(null); const chunks = useRef<Blob[]>([]); const raf = useRef(0); const timer = useRef<ReturnType<typeof setInterval>>(); const samples = useRef<number[]>([]); const start = useRef(0); const ctx = useRef<AudioContext | null>(null);
-  const cleanup = () => { cancelAnimationFrame(raf.current); clearInterval(timer.current); stream.current?.getTracks().forEach((t) => t.stop()); ctx.current?.close().catch(() => {}); };
+  const rec = useRef<MediaRecorder | null>(null); const stream = useRef<MediaStream | null>(null); const chunks = useRef<Blob[]>([]); const raf = useRef(0); const timer = useRef<ReturnType<typeof setInterval> | null>(null); const samples = useRef<number[]>([]); const start = useRef(0); const ctx = useRef<AudioContext | null>(null);
+  const cleanup = () => { cancelAnimationFrame(raf.current); if (timer.current !== null) clearInterval(timer.current); stream.current?.getTracks().forEach((t) => t.stop()); ctx.current?.close().catch(() => {}); };
   useEffect(() => () => { cleanup(); if (url) URL.revokeObjectURL(url); }, []); // eslint-disable-line
   const begin = async () => {
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return toast('err', 'Voice recording is not supported in this browser.');

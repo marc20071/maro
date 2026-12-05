@@ -6,11 +6,7 @@ export default function ContactPage() {
 
       <p className="mb-8 leading-8 text-gray-400">
         Have a question, feedback, technical issue,
-<<<<<<< HEAD
         partnership inquiry, or concern about MARO?
-=======
-        partnership inquiry, or concern about Maro AI?
->>>>>>> origin/main
         We welcome your feedback.
       </p>
 
@@ -24,11 +20,7 @@ export default function ContactPage() {
         </p>
 
         <p className="mb-2 text-gray-400">
-<<<<<<< HEAD
           Platform: MARO
-=======
-          Platform: Maro AI
->>>>>>> origin/main
         </p>
 
         <p className="mb-2 text-gray-400">

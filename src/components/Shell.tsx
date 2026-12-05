@@ -19,7 +19,6 @@ import {
   X,
   LogIn,
   UserPlus,
-<<<<<<< HEAD
   Bell,
   Bot,
   Clapperboard,
@@ -31,14 +30,11 @@ import {
   UserRound,
   Film,
   Layers,
-=======
->>>>>>> origin/main
 } from 'lucide-react';
 
 import Logo from './Logo';
 import InstallButton from './InstallButton';
 import { createClient } from '@/lib/supabase-browser';
-<<<<<<< HEAD
 import { ToastProvider, ViewerCtx } from './m/ui';
 import { PlayerProvider, MiniPlayer } from './m/player';
 
@@ -74,46 +70,26 @@ const MOBILE_TABS = [
 // AI routes keep the original narrow, padded layout; social routes get wider layouts; Shorts/Messages are full-bleed.
 const AI_PATHS = ['/', '/coding', '/medicine', '/learning', '/history', '/settings', '/admin'];
 const FULL_BLEED = ['/shorts', '/messages'];
-=======
-
-const NAV = [
-  { href: '/', label: 'Home', icon: Home },
-  { href: '/coding', label: 'Coding', icon: Code2 },
-  { href: '/medicine', label: 'Medicine', icon: Stethoscope },
-  { href: '/learning', label: 'Learning', icon: GraduationCap },
-  { href: '/history', label: 'Chat history', icon: History },
-  { href: '/settings', label: 'Settings', icon: Settings },
-];
->>>>>>> origin/main
 
 export default function Shell({
   children,
   name,
   email,
   isAdmin,
-<<<<<<< HEAD
   userId = null,
-=======
->>>>>>> origin/main
 }: {
   children: React.ReactNode;
   name: string;
   email: string;
   isAdmin: boolean;
-<<<<<<< HEAD
   userId?: string | null;
-=======
->>>>>>> origin/main
 }) {
   const path = usePathname();
   const router = useRouter();
 
   const [collapsed, setCollapsed] = useState(false);
   const [open, setOpen] = useState(false);
-<<<<<<< HEAD
   const [unread, setUnread] = useState(0);
-=======
->>>>>>> origin/main
 
   useEffect(() => {
     setOpen(false);
@@ -123,7 +99,6 @@ export default function Shell({
   const isGuest = !email || email === 'Not signed in';
 
   // Guests only access public AI sections
-<<<<<<< HEAD
   const visibleNav = isGuest ? NAV.filter((item) => item.guest) : NAV;
 
   // Unread notifications badge (signed-in users only).
@@ -143,17 +118,6 @@ export default function Shell({
   // Only authenticated administrators see Admin
   const items: NavItem[] = !isGuest && isAdmin
     ? [...visibleNav, { href: '/admin', label: 'Admin', icon: ShieldCheck, group: 'account' as const }]
-=======
-  const visibleNav = isGuest
-    ? NAV.filter((item) =>
-        ['/', '/coding', '/medicine', '/learning'].includes(item.href)
-      )
-    : NAV;
-
-  // Only authenticated administrators see Admin
-  const items = !isGuest && isAdmin
-    ? [...visibleNav, { href: '/admin', label: 'Admin', icon: ShieldCheck }]
->>>>>>> origin/main
     : visibleNav;
 
   async function logout() {
@@ -167,7 +131,6 @@ export default function Shell({
       className="flex flex-1 flex-col gap-1 p-3"
       aria-label="Main"
     >
-<<<<<<< HEAD
       {items.map(({ href, label, icon: Icon }, i) => {
         const active =
           href === '/' ? path === '/' : path.startsWith(href);
@@ -201,27 +164,6 @@ export default function Shell({
               )}
             </Link>
           </div>
-=======
-      {items.map(({ href, label, icon: Icon }) => {
-        const active =
-          href === '/' ? path === '/' : path.startsWith(href);
-
-        return (
-          <Link
-            key={href}
-            href={href}
-            title={label}
-            aria-current={active ? 'page' : undefined}
-            className={`flex min-h-[44px] items-center gap-3 rounded-xl px-3 text-sm transition-colors ${
-              active
-                ? 'bg-saffron-soft text-saffron'
-                : 'text-mute hover:bg-ink-700 hover:text-paper'
-            }`}
-          >
-            <Icon size={18} className="shrink-0" />
-            {!collapsed && <span>{label}</span>}
-          </Link>
->>>>>>> origin/main
         );
       })}
     </nav>
@@ -277,7 +219,6 @@ export default function Shell({
     </div>
   );
 
-<<<<<<< HEAD
   const isAI = AI_PATHS.some((p) => (p === '/' ? path === '/' : path.startsWith(p)));
   const bleed = FULL_BLEED.some((p) => path.startsWith(p));
 
@@ -285,9 +226,6 @@ export default function Shell({
     <ToastProvider>
     <ViewerCtx.Provider value={{ id: isGuest ? null : userId, name }}>
     <PlayerProvider>
-=======
-  return (
->>>>>>> origin/main
     <div className="flex h-dvh overflow-hidden">
 
       {/* DESKTOP SIDEBAR */}
@@ -369,7 +307,6 @@ export default function Shell({
           {/* RIGHT HEADER ACTIONS */}
           <div className="ml-auto flex items-center gap-2">
 
-<<<<<<< HEAD
             <Link href="/search" aria-label="Search" className="grid h-10 w-10 place-items-center rounded-xl text-mute hover:bg-ink-700 hover:text-paper">
               <Search size={20} />
             </Link>
@@ -379,8 +316,6 @@ export default function Shell({
                 {unread > 0 && <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 rounded-full bg-saffron" />}
               </Link>
             )}
-=======
->>>>>>> origin/main
             <InstallButton />
 
             {isGuest ? (
@@ -409,7 +344,6 @@ export default function Shell({
         </header>
 
         {/* PAGE CONTENT */}
-<<<<<<< HEAD
         <main
           id="main"
           className={`flex min-h-0 flex-1 flex-col overflow-y-auto ${
@@ -421,15 +355,10 @@ export default function Shell({
               bleed ? 'max-w-none' : isAI ? 'max-w-4xl' : 'max-w-6xl'
             }`}
           >
-=======
-        <main className="flex min-h-0 flex-1 flex-col overflow-y-auto p-3 pb-[max(1rem,env(safe-area-inset-bottom))] sm:p-6">
-          <div className="mx-auto flex w-full max-w-4xl min-w-0 flex-1 flex-col">
->>>>>>> origin/main
             {children}
           </div>
         </main>
 
-<<<<<<< HEAD
         <MiniPlayer />
 
         {/* MOBILE BOTTOM NAVIGATION */}
@@ -468,9 +397,5 @@ export default function Shell({
     </PlayerProvider>
     </ViewerCtx.Provider>
     </ToastProvider>
-=======
-      </div>
-    </div>
->>>>>>> origin/main
   );
 }

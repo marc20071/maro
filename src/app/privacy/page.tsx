@@ -16,17 +16,10 @@ export default function PrivacyPage() {
           </h2>
 
           <p>
-<<<<<<< HEAD
             MARO is developed and maintained by
             GISUBIZO Marc. This Privacy Policy explains
             how information may be collected, used,
             stored, and processed when you use MARO.
-=======
-            Maro AI is developed and maintained by
-            GISUBIZO Marc. This Privacy Policy explains
-            how information may be collected, used,
-            stored, and processed when you use Maro AI.
->>>>>>> origin/main
             By using the platform, you acknowledge
             the practices described in this policy.
           </p>
@@ -226,11 +219,7 @@ export default function PrivacyPage() {
           <p>
             GISUBIZO Marc
             <br />
-<<<<<<< HEAD
             MARO Developer
-=======
-            Maro AI Developer
->>>>>>> origin/main
             <br />
             <a
               href="mailto:marcgisubi@gmail.com"
